@@ -1,0 +1,79 @@
+#arithmatic operator 
+print("arithmatic operator ")
+a=5
+b=8
+
+print("a+b=",a+b)
+print(a-b)
+print(a*b)
+print(a/b)
+print(a%b)
+print(a//b)
+
+#assignment operator
+print("assignment operator ")
+a=4-1 #assing 4-1 in a
+print(a)
+b=8
+b += 8
+print(b) #increament the value of b by 8 and assign to it
+b-=2 
+print(b) #decreament the value of b by 8 and assign to it
+a=5
+print(a)
+a+=3
+print(a)
+
+a-=3
+print(a)
+a*=3
+print(a)
+a/=3
+print(a)
+a%=3
+print(a)
+a**=3
+print(a)
+a//=3
+print(a)
+
+#Comparison operator/conditinal operator
+a=5
+b=2
+
+print("conditional operator ")
+d = 5>2#return ture 
+print (d)
+e =5<2 #return false 
+print(e)
+e =5<=5 #return true
+print(e)
+e =5==5 #return true
+print(e)
+#comparison between the = & == is . the = is use to assign and the == is use to compare
+print(a>4)
+print(a<4)
+print(a>=4)
+print(a<=4)
+print(a==4)#is equal to 4?
+print(a==5)#is equal to 5?
+print(a!=5)#is not equal to 4
+
+#logical operators 
+print("logical operator for OR :")
+print("True or False is ", True or False)
+print("False or true is ", False or True)
+print("True or True is ", True or True)
+print("False or False is ", False or False)
+
+print("logical operator for AND: ")
+print("True AND False is ", True and False)
+print("False AND true is ", False and True)
+print("True AND True is ", True and True)
+print("False AND False is ", False and False)
+
+print(not(True))
+print(not(False))
+
+
+
